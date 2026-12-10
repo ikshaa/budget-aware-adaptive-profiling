@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+# LaTeX build leftovers
+*.aux
+*.log
+*.out
+*.bbl
+*.blg

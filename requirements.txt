@@ -1,0 +1,9 @@
+# Analysis scripts (CPU) need these:
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Data-collection harnesses (GPU) also need these:
+torch
+transformers   # only for profiling_harness_llm.py
